@@ -2,7 +2,7 @@
 
 Bundle de providers Nuvio, films et séries uniquement (VF / VOSTFR / VO).
 
-**Version : 1.4.0** — 16 providers.
+**Version : 1.0.0** — 16 providers.
 
 ## Providers
 
