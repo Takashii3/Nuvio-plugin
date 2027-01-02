@@ -1,0 +1,377 @@
+{
+  "name": "Nuvio Addons — Films & Séries VF",
+  "version": "1.0.0",
+  "scrapers": [
+    {
+      "id": "1jour1film",
+      "name": "1jour1film",
+      "description": "Films et séries VF (lecteur HLS, audio français + sous-titres FR/EN, numérotation TMDB).",
+      "version": "0.2.0",
+      "hasSettings": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/1jour1film.js",
+      "enabled": true,
+      "logo": "https://1jour1film1226c.cyou/wp-content/uploads/2024/10/1J1F.jpg",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false
+    },
+    {
+      "id": "coflix",
+      "name": "Coflix",
+      "description": "Films et séries VF/VOSTFR indexés par TMDB (registre de lecteurs + flux premium).",
+      "version": "3.0.0",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/coflix.js",
+      "enabled": true,
+      "logo": "https://coflix.quest/images/favicon-coflix.png",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "limited": false,
+      "supportsExternalPlayer": false,
+      "hasSettings": true
+    },
+    {
+      "id": "dulourd",
+      "name": "DuLourd",
+      "description": "Séries, animes et cartoons en streaming VF et VOSTFR.",
+      "version": "1.0.15",
+      "supportedTypes": [
+        "tv"
+      ],
+      "filename": "providers/dulourd.js",
+      "enabled": true,
+      "logo": "https://www.dulourd.hair/templates/dulourd2/icon/favicon.png",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false
+    },
+    {
+      "id": "flemmix",
+      "name": "Flemmix",
+      "description": "Films et séries en streaming VF/VOSTFR (serveurs signés multi-sources, recherche bilingue FR/EN).",
+      "version": "1.0.14",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/flemmix.js",
+      "enabled": true,
+      "logo": "https://flemmix.me/favicon.ico",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false
+    },
+    {
+      "id": "flixvision",
+      "name": "FlixVision",
+      "description": "Films et séries VF/VO via l'API du lecteur Vidy (serveur Paris en français, Miami en VO, 480p→2160p).",
+      "version": "0.1.0",
+      "hasSettings": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/flixvision.js",
+      "enabled": true,
+      "logo": "https://flixvision.xyz/favicon.ico",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false
+    },
+    {
+      "id": "frembed",
+      "name": "Frembed",
+      "description": "Films et séries VF/VOSTFR/VO via une API indexée TMDB (flux résolus en direct).",
+      "version": "1.0.0",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/frembed.js",
+      "enabled": true,
+      "logo": "https://frembed.blog/favicon.ico",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false
+    },
+    {
+      "id": "frenchstream",
+      "name": "Frenchstream",
+      "description": "Films, séries et animes en VF et VOSTFR (recherche exacte par tag TMDB, réglages langue/hosts — Mobile uniquement).",
+      "version": "2.0.24",
+      "hasSettings": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/frenchstream.js",
+      "enabled": true,
+      "logo": "https://french-stream.net/favicon.ico",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "moviebox",
+      "name": "MovieBox",
+      "description": "Films et séries en VF, VOSTFR et VA (catalogue FR, pistes audio multiples, MP4 1080p).",
+      "version": "0.1.0",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/moviebox.js",
+      "enabled": true,
+      "logo": "https://moviebox01.com/favicon.png",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false
+    },
+    {
+      "id": "movix",
+      "name": "Movix",
+      "description": "Films, Séries et Animes en VF et VOSTFR.",
+      "version": "0.1.6",
+      "hasSettings": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/movix.js",
+      "enabled": true,
+      "logo": "https://movix.fun/movix.png",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "mkv",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": true
+    },
+    {
+      "id": "nakios",
+      "name": "Nakios",
+      "description": "Films et séries VF/VOSTFR : toutes les sources de chaque version résolues en direct.",
+      "version": "1.1.1",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/nakios.js",
+      "enabled": true,
+      "logo": "https://nakios.store/favicon.png",
+      "contentLanguage": [
+        "fr",
+        "en"
+      ],
+      "formats": [
+        "mp4"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false
+    },
+    {
+      "id": "papadustream",
+      "name": "Papadustream",
+      "description": "Films et séries en streaming HLS (multi-qualité 360p-1080p, multi-langue).",
+      "version": "1.1.2",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/papadustream.js",
+      "enabled": true,
+      "logo": "https://papadustream.club/favicon.ico",
+      "contentLanguage": [
+        "fr",
+        "en"
+      ],
+      "formats": [
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false
+    },
+    {
+      "id": "purstream",
+      "name": "Purstream",
+      "description": "Films et séries MULTI (audio multi-langues) : résolution par titre TMDB, flux HLS signés directs.",
+      "version": "1.0.0",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/purstream.js",
+      "enabled": true,
+      "logo": "https://purstream.bot/favicon.ico",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false
+    },
+    {
+      "id": "streamzo",
+      "name": "StreamZo",
+      "description": "Films et séries en streaming VF/VOSTFR (recherche par suggestion, langues multi-sources).",
+      "version": "1.0.7",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/streamzo.js",
+      "enabled": true,
+      "logo": "https://streamzo.fr/static/favicon.ico",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false
+    },
+    {
+      "id": "voirdrama",
+      "name": "Voirdrama",
+      "description": "Dramas VF et VOSTFR en streaming.",
+      "version": "0.0.4",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/voirdrama.js",
+      "enabled": true,
+      "logo": "https://voirdrama.to/favicon.ico",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false
+    },
+    {
+      "id": "webflix",
+      "name": "Webflix",
+      "description": "Films et séries VF/VOSTFR (MP4 directs + lecteurs externes).",
+      "version": "0.1.5",
+      "hasSettings": true,
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/webflix.js",
+      "enabled": true,
+      "logo": "https://webflix.art/favicon.ico",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false
+    },
+    {
+      "id": "wookafr",
+      "name": "Wookafr",
+      "description": "Films et séries en streaming VF/VOSTFR (multi-serveurs).",
+      "version": "1.0.15",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "filename": "providers/wookafr.js",
+      "enabled": true,
+      "logo": "https://wookafr.boston/wp-content/uploads/2023/08/icon-192x192-1.webp",
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ],
+      "limited": false,
+      "disabledPlatforms": [],
+      "supportsExternalPlayer": false
+    }
+  ]
+}

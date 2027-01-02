@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json.schemastore.org/package.json",
+  "name": "nuvio-addons",
+  "version": "1.0.0",
+  "description": "Nuvio providers — films et séries VF/VOSTFR (sans anime)",
+  "scripts": {
+    "build": "node build.js",
+    "build:minify": "node build.js --minify",
+    "build:watch": "nodemon --watch src -e js,json --exec 'node build.js'",
+    "serve": "node server.js",
+    "lint": "node scripts/lint-runtime.js",
+    "validate": "node scripts/validate-manifest.js",
+    "test": "node test_providers.js",
+    "check": "node scripts/lint-runtime.js && node scripts/validate-manifest.js"
+  },
+  "devDependencies": {
+    "esbuild": "^0.27.3",
+    "nodemon": "^3.1.0"
+  },
+  "keywords": [
+    "nuvio",
+    "streaming",
+    "providers",
+    "vf"
+  ],
+  "license": "GPL-3.0",
+  "dependencies": {
+    "@js-temporal/polyfill": "^0.5.1",
+    "cheerio-without-node-native": "^0.20.2"
+  }
+}
